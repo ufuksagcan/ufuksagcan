@@ -21,7 +21,7 @@ Data Science and Analytics student at KMÜ. I work on machine learning, computer
 - **[Poltergeist](https://github.com/ufuksagcan/Poltergeist)**: regression model that predicts stellar parameters and 30 element abundances from Gaia XP spectra, with per-sample uncertainty.
 - **[Draugr](https://github.com/ufuksagcan/Draugr)**: template-based text generator that explains results using only measured values and their sources.
 - **[omni-control](https://github.com/ufuksagcan/omni-control)**: control a computer from a phone (Windows, Linux, Android).
-- **[CEM-capraz-entropi](https://github.com/ufuksagcan/CEM-capraz-entropi)**: Cross-Entropy Method with 2-opt for the travelling salesman problem.
+- **[Corvus](https://github.com/ufuksagcan/Corvus)**: local Turkish desktop assistant for Windows. Qwen3-8B with tool calling, memory and background screen control.
 
 <p align="center">
   <picture>
