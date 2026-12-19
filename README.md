@@ -1,12 +1,18 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./stars-banner.svg" />
-    <img src="./day-banner.svg" width="100%" alt="Ufuk – Data Science · Machine Learning" />
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-night.svg" />
+    <img src="./banner-day.svg" width="100%" alt="Ufuk – Data Science · Machine Learning" />
   </picture>
 </p>
-<p align="center"><sub>Night background: <a href="https://www.eso.org/public/images/milkywaylasilla-cc/">ESO/F. Char</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Mirrored, rotated, cropped and recoloured.</sub></p>
 
 Data Science and Analytics student at KMÜ. I work on machine learning, computer vision and data tools, mostly in Python.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./orbit-dark.svg" />
+    <img src="./orbit-light.svg" width="100%" alt="" />
+  </picture>
+</p>
 
 ### Projects
 
@@ -17,6 +23,22 @@ Data Science and Analytics student at KMÜ. I work on machine learning, computer
 - **[omni-control](https://github.com/ufuksagcan/omni-control)**: control a computer from a phone (Windows, Linux, Android).
 - **[CEM-capraz-entropi](https://github.com/ufuksagcan/CEM-capraz-entropi)**: Cross-Entropy Method with 2-opt for the travelling salesman problem.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./stars-strip.svg" />
+    <img src="./sky-strip.svg" width="100%" alt="" />
+  </picture>
+</p>
+
 ### Stack
 
 Python · PyTorch · ONNX · SQL · JavaScript · Flask · Jupyter
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./stars-footer.svg" />
+    <img src="./sky-footer.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<p align="center"><sub><sub>Night background: <a href="https://www.eso.org/public/images/milkywaylasilla-cc/">ESO/F. Char</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Mirrored, rotated, cropped and recoloured.</sub></sub></p>
