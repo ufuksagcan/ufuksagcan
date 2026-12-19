@@ -34,6 +34,10 @@ Data Science and Analytics student at KMÜ. I work on machine learning, computer
 
 Python · PyTorch · ONNX · SQL · JavaScript · Flask · Jupyter
 
+### Contact
+
+[ufuksagcan927@gmail.com](mailto:ufuksagcan927@gmail.com)
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./stars-footer.svg" />
